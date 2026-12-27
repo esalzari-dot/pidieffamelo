@@ -87,6 +87,12 @@ legend{padding:0;margin-bottom:8px;font-weight:500}
 #share{margin-top:12px}
 .row{display:flex;justify-content:space-between;margin:12px -8px 0}
 
+#guide ol{margin:0 0 16px;padding-left:1.5em}
+#guide li{padding-left:4px;margin-bottom:12px}
+#guide p{color:var(--soft);margin-bottom:12px}
+#guide b{color:var(--text)}
+#guide .big{margin-top:8px}
+
 #toast{position:fixed;z-index:20;left:16px;right:16px;bottom:calc(100px + env(safe-area-inset-bottom));margin:auto;max-width:440px;
   background:var(--text);color:var(--ink);border-radius:var(--r);padding:14px 16px;font-weight:500;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
 #toast.on{opacity:1;visibility:visible}

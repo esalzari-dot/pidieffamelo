@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "Foto in PDF",
-  "short_name": "Foto in PDF",
+  "name": "Pidieffamelo",
+  "short_name": "Pidieffamelo",
   "description": "Trasforma le foto della galleria in un PDF, direttamente sul telefono.",
   "lang": "it",
   "start_url": "./",

@@ -304,10 +304,17 @@ $('result').addEventListener('close', () => { pdf = null; });
 
 /* ---------- installazione, offline, condivisione dalla galleria ---------- */
 
-let installEvent;
-addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installEvent = e; $('install').hidden = false; });
+// Il pulsante c'è sempre finché l'app non è installata: se il browser non offre
+// la propria finestra di installazione, mostra le istruzioni.
+let installEvent = null;
+$('install').hidden = matchMedia('(display-mode: standalone)').matches;
+addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installEvent = e; });
 addEventListener('appinstalled', () => { $('install').hidden = true; });
-$('install').addEventListener('click', () => { installEvent?.prompt(); $('install').hidden = true; });
+$('install').addEventListener('click', () => {
+  if (!installEvent) return $('guide').showModal();
+  installEvent.prompt();
+  installEvent = null; // si può usare una volta sola
+});
 
 // "ready" arriva solo quando tutti i file sono stati salvati sul telefono.
 if (navigator.serviceWorker) {
@@ -321,7 +328,7 @@ if (navigator.serviceWorker) {
   });
 }
 
-// Foto arrivate da Galleria > Condividi > Foto in PDF (vedi sw.js)
+// Foto arrivate da Galleria > Condividi > Pidieffamelo (vedi sw.js)
 async function takeShared() {
   if (!('caches' in window) || !(await caches.has('condivise'))) return;
   const cache = await caches.open('condivise');

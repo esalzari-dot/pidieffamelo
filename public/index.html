@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Foto in PDF</title>
+<title>Pidieffamelo</title>
 <meta name="description" content="Trasforma le foto della galleria in un PDF, direttamente sul telefono.">
 <meta name="theme-color" content="#17493c">
 <link rel="manifest" href="manifest.webmanifest">
@@ -13,7 +13,7 @@
 </head>
 <body>
 <header>
-  <h1>Foto in PDF</h1>
+  <h1>Pidieffamelo</h1>
   <button id="install" class="quiet" hidden>Installa</button>
 </header>
 
@@ -80,6 +80,20 @@
     <button id="back" class="text">Torna alle pagine</button>
     <button id="restart" class="text">Nuovo PDF</button>
   </div>
+</dialog>
+
+<dialog id="guide" aria-labelledby="guideTitle">
+  <form method="dialog">
+    <h2 id="guideTitle">Installa l'app su Android</h2>
+    <ol>
+      <li>In Chrome tocca il menu <b>⋮</b> in alto a destra.</li>
+      <li>Scegli <b>Aggiungi a schermata Home</b> o <b>Installa app</b>.</li>
+      <li>Tocca <b>Installa</b>, non «Crea scorciatoia».</li>
+    </ol>
+    <p>Hai aperto il link da WhatsApp o Facebook? Tocca prima <b>⋮</b>, poi <b>Apri in Chrome</b>.</p>
+    <p>Se l'app è già installata, aprila dalla sua icona.</p>
+    <button class="primary big">Ho capito</button>
+  </form>
 </dialog>
 
 <div id="toast" role="status"></div>

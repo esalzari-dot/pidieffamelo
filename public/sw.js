@@ -1,7 +1,7 @@
 // Offline + ricezione delle foto condivise dalla galleria.
 // Per pubblicare un aggiornamento aumenta questo numero: senza, i telefoni
 // che hanno già l'app continuano a usare la versione scaricata.
-const VERSION = 1;
+const VERSION = 2;
 const CACHE = `app-${VERSION}`;
 const ASSETS = ['./', 'style.css', 'app.js', 'pdf.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 

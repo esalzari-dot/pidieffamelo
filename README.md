@@ -1,4 +1,4 @@
-# pidieffamelo: Foto in PDF
+# Pidieffamelo
 
 PWA per Android: scegli una o più foto dalla galleria e ne ricavi un PDF. Tutto avviene sul telefono, senza server.
 
